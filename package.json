@@ -1,0 +1,30 @@
+{
+  "name": "seyfo",
+  "version": "1.0.0",
+  "description": "Bu bir deneme projesidir",
+  "license": "ISC",
+  "author": "Seyfullah DUMAN",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "seyfo": "echo `Benim adım seyfo`",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "deneme",
+    "paket"
+  ],
+  "dependencies": {
+    "mongoose": "^9.0.1",
+    "nodemailer": "^7.0.11",
+    "simple-is": "^0.2.0"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dumanseyf-gif/seyfo-duman.git"
+  }
+}
